@@ -1,0 +1,322 @@
+.header {
+    width: 100%;
+    background: #fff;
+    height: 480px;
+}
+
+.topBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    background: #222;
+    color: #faebd7;
+    font-size: 13px;
+    padding: 2px 0;
+}
+
+.topBarIcon {
+    margin-right: 6px;
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+.topBar p {
+    margin: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.headerRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1280px;
+    margin: 0px 0px 1px 275px;
+    padding: 24px 32px 10px;
+    background: #fff;
+    gap: 100px;
+}
+
+.logoSection img {
+    width: 35.61px;
+    height: 35.66px;
+    margin-right: 178px;
+    margin-left: -110px;
+}
+
+.middletext {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    vertical-align: middle;
+
+}
+
+.logoText {
+    letter-spacing: 2px;
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+    width: 107px;
+    height: 44px;
+    top: 36px;
+    left: 667px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.iconBtn {
+    background: none;
+    border: none;
+    font-size: 21px;
+    color: #232323;
+    padding: 0 5px;
+    margin: 0;
+    cursor: pointer;
+    transition: color .18s;
+}
+
+.iconBtn:hover {
+    color: #0070f3;
+}
+
+.searchForm {
+    display: flex;
+    align-items: center;
+    border: 1px solid #eee;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: #fafafa;
+}
+
+.searchInput {
+    border: none;
+    background: transparent;
+    padding: 5px 7px;
+    font-size: 15px;
+    outline: none;
+    width: 100px;
+}
+
+.langDrop {
+    position: relative;
+}
+
+.arrow {
+    font-size: 13px;
+    margin-left: 3px;
+}
+
+.nav {
+    width: 100%;
+    margin: 24px auto;
+    padding: 12px 0 26px 0;
+    background: #fff;
+    text-align: center;
+    gap: 64px;
+
+}
+
+.nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 42px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav li {
+    font-weight: 700;
+    font-size: 18px;
+    color: #232323;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: color 0.1s;
+}
+
+.nav li:hover {
+    color: #0070f3;
+}
+
+.nav a {
+    color: #232323;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    color: #0070f3;
+}
+
+.texts {
+    text-align: center;
+    margin: 52px 0 38px 0;
+}
+
+.texts h1 {
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    height: 72px;
+
+}
+
+.texts p {
+    font-family: Simplon Norm;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 22px;
+    line-height: 40px;
+    text-align: center;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 721px;
+    height: 80px;
+    margin-left: 400px;
+
+}
+
+@media (max-width: 900px) {
+    .headerRow {
+        flex-direction: column;
+        gap: 14px;
+        padding: 18px 8px 8px 8px;
+    }
+
+    .logoText,
+    .texts h1 {
+        font-size: 30px;
+    }
+
+    .nav ul {
+        gap: 14px;
+        font-size: 15px;
+    }
+
+    .searchInput {
+        width: 70px;
+    }
+}
+
+@media (max-width: 600px) {
+    .topBar {
+        gap: 8px;
+        font-size: 10px;
+        flex-wrap: wrap;
+    }
+
+    .headerRow {
+        flex-direction: column;
+        gap: 7px;
+        padding: 8px 2px;
+    }
+
+    .nav ul {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .logoSection img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .actions {
+        gap: 7px;
+    }
+
+    .searchInput {
+        width: 45px;
+    }
+
+    .texts h1 {
+        font-size: 22px;
+    }
+
+    .texts p {
+        font-size: 14px;
+    }
+}
+
+.filterBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 2px solid #ececec;
+  padding: 26px 28px 28px 24px;
+  margin: 24px 0 10px 0;
+  box-sizing: border-box;
+  min-height: 62px;
+}
+
+.filterBarLeft {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.productCount {
+  font-weight: 700;
+  font-size: 22px;
+  color: #181818;
+  letter-spacing: 0.01em;
+}
+
+.hideFilter {
+  font-size: 18px;
+  color: #5b5b5b;
+  text-decoration: underline;
+  font-family: serif;
+  font-weight: 400;
+  margin-left: 21px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+.filterBarRight {
+  font-weight: 700;
+  font-size: 20px;
+  color: #181818;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+}
+
+.sortBy {
+  font-size: 19px;
+  text-transform: uppercase;
+  letter-spacing: 0.022em;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+@media (max-width: 900px) {
+  .filterBar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 16px 8px;
+    min-height: 38px;
+  }
+  .productCount, .hideFilter, .filterBarRight, .sortBy {
+    font-size: 15px;
+  }
+}
